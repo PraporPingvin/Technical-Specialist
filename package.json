@@ -1,0 +1,32 @@
+{
+  "name": "polza-technical-assignment",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@11.9.0",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "db:import": "node --env-file-if-exists=.env scripts/import-companies.ts",
+    "db:check": "node scripts/import-companies.ts --dry-run",
+    "db:import-review": "node --env-file-if-exists=.env scripts/import-review.ts",
+    "db:check-review": "node scripts/import-review.ts --dry-run",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "csv-parse": "^7.0.2",
+    "next": "^16.2.12",
+    "pg": "^8.16.3",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "@types/pg": "^8.15.5",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.4",
+    "typescript": "^5.9.2"
+  }
+}

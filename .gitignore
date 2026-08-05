@@ -1,0 +1,9 @@
+node_modules/
+.pnpm-store/
+.env
+.next/
+.docx-review/
+coverage/
+npm-debug.log*
+.next-dev.*.log
+*.tsbuildinfo
